@@ -1,0 +1,76 @@
+# Downhill Classics
+
+Die grossen Abfahrten zum Selberfahren: **Lauberhorn** in Wengen und die **Streif** in Kitzbühel, nachgebaut aus echten
+Geländedaten. Fahr gegen die Uhr, gegen deine eigene Bestzeit als Geist und in einer Liga mit deinen Freunden.
+
+Gratis, ohne Werbung, ohne Konto.
+
+## Herunterladen
+
+| Dein Computer | Datei |
+|---|---|
+| **Mac mit Apple-Chip** (M1, M2, M3, M4 …) | [Downhill-Classics-mac-arm64.dmg](https://github.com/damiangriffel/downhill-classics-releases/releases/latest/download/Downhill-Classics-mac-arm64.dmg) |
+| **Mac mit Intel-Prozessor** | [Downhill-Classics-mac-x64.dmg](https://github.com/damiangriffel/downhill-classics-releases/releases/latest/download/Downhill-Classics-mac-x64.dmg) |
+| **Windows** 10 oder 11 | [Downhill-Classics-Windows-Setup.exe](https://github.com/damiangriffel/downhill-classics-releases/releases/latest/download/Downhill-Classics-Windows-Setup.exe) |
+
+**Welcher Mac?** Apfel-Menü → «Über diesen Mac»: Steht dort «Chip», ist es ein Apple-Chip; steht «Prozessor … Intel», die
+Intel-Datei. Der Mac braucht macOS 12 (Monterey) oder neuer.
+
+**Windows auf ARM** (z. B. Surface Pro X, Copilot+-PC mit Snapdragon): dieselbe Windows-Datei nehmen. Sie läuft dort
+übersetzt, etwas langsamer als auf einem gewöhnlichen PC.
+
+Jede Datei ist etwa 170 MB gross. Ältere Versionen und was neu ist: [alle Versionen](https://github.com/damiangriffel/downhill-classics-releases/releases).
+
+## Beim ersten Öffnen kommt eine Warnung – das ist normal
+
+Die App ist gratis und darum nicht bei Apple oder Microsoft registriert. Dein Computer warnt deshalb beim ersten Start.
+So öffnest du sie trotzdem (etwa 3 Minuten):
+
+### Mac
+1. DMG doppelklicken und «Downhill Classics» in den Ordner «Programme» ziehen.
+2. Im Ordner «Programme» die App doppelklicken. Es erscheint «Downhill Classics kann nicht geöffnet werden …» – **Fertig** klicken.
+3. **Systemeinstellungen → Datenschutz & Sicherheit** öffnen, ganz nach unten scrollen: bei «Downhill Classics wurde
+   blockiert» auf **Trotzdem öffnen** klicken und mit Passwort oder Touch ID bestätigen.
+4. App nochmals öffnen und **Öffnen** wählen. Ab jetzt startet sie normal.
+
+<details>
+<summary>Nur wenn das nicht klappt («… ist beschädigt und kann nicht geöffnet werden»)</summary>
+
+Programm «Terminal» öffnen, diese Zeile einfügen und Enter drücken. Danach die App normal öffnen. Bist du unsicher, frag
+lieber nach.
+
+```
+xattr -dr com.apple.quarantine "/Applications/Downhill Classics.app"
+```
+</details>
+
+### Windows
+1. `Downhill-Classics-Windows-Setup.exe` herunterladen. Fragt der Browser, ob du die Datei behalten willst: **Behalten**.
+2. Doppelklicken. Erscheint das blaue Fenster «Der Computer wurde durch Windows geschützt»: **Weitere Informationen**,
+   dann **Trotzdem ausführen**.
+3. Installieren – ohne Administratorrechte. Danach liegt «Downhill Classics» im Startmenü und auf dem Desktop.
+
+## Fahren
+Du brauchst eine **Tastatur** oder ein **Gamepad** (Xbox oder PlayStation). Auf Tablets und Telefonen läuft das Spiel nicht.
+Die wichtigsten Tasten zeigt das Startbild, alle weiteren die Pause.
+
+## Liga
+Im Startbild einer Strecke oben rechts **Liga**: Namen eingeben (kein Passwort, keine E-Mail) und einmal das
+**Beitrittswort** – das bekommst du von dem, der dich eingeladen hat. Danach gehen deine Bestzeiten automatisch in die
+Liga, und du kannst gegen die Fahrten der anderen als Geist antreten. Wo die Liga läuft und was dabei gespeichert wird,
+steht in der Liga-Tafel unter «Server · Daten».
+
+Ohne Liga geht alles auch: Fahrten lassen sich als Datei verschicken und als Geist laden.
+
+## Neue Versionen
+- **Windows:** Die App meldet eine neue Version. Nach **Herunterladen** wird sie beim Beenden installiert.
+- **Mac:** Die App meldet «Version x ist da – herunterladen». Die neue DMG wie beim ersten Mal installieren; die Warnung
+  von Apple kommt dabei wieder (Schritte 2 bis 4 oben).
+
+Bestzeiten, Fahrten und Einstellungen bleiben bei jedem Update erhalten. Was neu ist, zeigt die App nach dem Update und
+unter **Hilfe → Was ist neu**.
+
+## Quellen
+Gelände, Karten, Musik und ihre Lizenzen stehen im Spiel unter **Einstellungen → Über → Quellen und Lizenzen**.
+
+Dieses Repository enthält nur die Downloads; ein Hobbyprojekt ohne Verbindung zu den Veranstaltern der Rennen.
