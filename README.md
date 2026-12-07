@@ -1,9 +1,41 @@
 # Downhill Classics
 
+![Lauberhorn: Canadian Corner, im Hintergrund die Eigernordwand](bilder/titel-lauberhorn.jpg)
+
 Die grossen Abfahrten zum Selberfahren: **Lauberhorn** in Wengen und die **Streif** in Kitzbühel, nachgebaut aus echten
 Geländedaten. Fahr gegen die Uhr, gegen deine eigene Bestzeit als Geist und in einer Liga mit deinen Freunden.
 
-Gratis, ohne Werbung, ohne Konto.
+Gratis, ohne Werbung, ohne Konto. **[→ Herunterladen](#herunterladen)**
+
+## Die Strecken
+
+### Lauberhorn · Wengen
+4,1 km, 1021 Höhenmeter – die längste Abfahrt im Weltcup. Russisprung, Hundschopf, Kernen-S und der Silberhornsprung,
+immer mit Eiger, Mönch und Jungfrau im Blick.
+
+<p>
+<img src="bilder/lauberhorn-hundschopf.jpg" width="49%" alt="Lauberhorn: Hundschopf mit Zuschauern">
+<img src="bilder/lauberhorn-fahrt.jpg" width="49%" alt="Lauberhorn: Fahrt zwischen den Fangnetzen">
+</p>
+
+### Streif · Kitzbühel
+3,1 km, 851 Höhenmeter – die gefürchtetste. Mausefalle, Steilhang, Hausbergkante und der Zielschuss ins volle Stadion.
+
+<p>
+<img src="bilder/streif-mausefalle.jpg" width="49%" alt="Streif: Mausefalle">
+<img src="bilder/streif-zielschuss.jpg" width="49%" alt="Streif: Zielschuss mit 105 km/h">
+</p>
+
+### Was dich erwartet
+- **Echtes Gelände:** Höhendaten, Wald, Netze und Tore nach den Originalstrecken.
+- **Geist:** Deine Bestzeit fährt als Schatten mit – oder die eines Freundes.
+- **Liga:** Eine Rangliste für dich und deine Freunde, jede Zeit wird anhand der Fahrt geprüft.
+- **Wetter:** Sonne, Eis oder Neuschnee verändern Tempo und Linie.
+
+<p>
+<img src="bilder/streif-fahrt.jpg" width="49%" alt="Streif: Fahrer in der Kurve">
+<img src="bilder/lobby.jpg" width="49%" alt="Startbildschirm mit beiden Strecken">
+</p>
 
 ## Herunterladen
 
@@ -71,6 +103,8 @@ Bestzeiten, Fahrten und Einstellungen bleiben bei jedem Update erhalten. Was neu
 unter **Hilfe → Was ist neu**.
 
 ## Quellen
-Gelände, Karten, Musik und ihre Lizenzen stehen im Spiel unter **Einstellungen → Über → Quellen und Lizenzen**.
+Gelände Lauberhorn: swissALTI3D und SWISSIMAGE © swisstopo. Gelände Streif: Land Tirol – data.tirol.gv.at
+(CC BY 4.0). Wege, Wald und Gebäude: © OpenStreetMap-Mitwirkende (ODbL). Alle Quellen und Lizenzen, auch der Musik,
+stehen im Spiel unter **Einstellungen → Über → Quellen und Lizenzen**. Die Bilder auf dieser Seite stammen aus dem Spiel.
 
 Dieses Repository enthält nur die Downloads; ein Hobbyprojekt ohne Verbindung zu den Veranstaltern der Rennen.
