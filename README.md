@@ -2,39 +2,50 @@
 
 ![Lauberhorn: Canadian Corner, im Hintergrund die Eigernordwand](bilder/titel-lauberhorn.jpg)
 
-Die grossen Abfahrten zum Selberfahren: **Lauberhorn** in Wengen und die **Streif** in Kitzbühel, nachgebaut aus echten
-Geländedaten. Fahr gegen die Uhr, gegen deine eigene Bestzeit als Geist und in einer Liga mit deinen Freunden.
+Die grossen Abfahrten zum Selberfahren: **Lauberhorn** in Wengen, die **Streif** in Kitzbühel und die **Saslong** in
+Gröden, nachgebaut aus echten Geländedaten. Fahr gegen die Uhr, gegen deine eigene Bestzeit als Geist und in einer Liga mit deinen Freunden.
 
 Gratis, ohne Werbung, ohne Konto. **[→ Herunterladen](#herunterladen)**
 
 ## Die Strecken
 
 ### Lauberhorn · Wengen
-4,1 km, 1021 Höhenmeter – die längste Abfahrt im Weltcup. Russisprung, Hundschopf, Kernen-S und der Silberhornsprung,
+4,2 km, 1022 Höhenmeter – die längste Abfahrt im Weltcup. Russisprung, Hundschopf, Kernen-S und der Silberhornsprung,
 immer mit Eiger, Mönch und Jungfrau im Blick.
 
 <p>
 <img src="bilder/lauberhorn-hundschopf.jpg" width="49%" alt="Lauberhorn: Hundschopf mit Zuschauern">
-<img src="bilder/lauberhorn-fahrt.jpg" width="49%" alt="Lauberhorn: Fahrt zwischen den Fangnetzen">
+<img src="bilder/lauberhorn-fahrt.jpg" width="49%" alt="Lauberhorn: Fahrt zwischen den Fangnetzen, hinten das Lauterbrunnental">
 </p>
 
 ### Streif · Kitzbühel
-3,1 km, 851 Höhenmeter – die gefürchtetste. Mausefalle, Steilhang, Hausbergkante und der Zielschuss ins volle Stadion.
+3,2 km, 851 Höhenmeter – die gefürchtetste. Mausefalle, Steilhang, Hausbergkante und der Zielschuss ins volle Stadion.
 
 <p>
 <img src="bilder/streif-mausefalle.jpg" width="49%" alt="Streif: Mausefalle">
-<img src="bilder/streif-zielschuss.jpg" width="49%" alt="Streif: Zielschuss mit 105 km/h">
+<img src="bilder/streif-zielschuss.jpg" width="49%" alt="Streif: Zielschuss mit Blick auf Kitzbühel">
+</p>
+
+### Saslong · Gröden
+3,5 km, 830 Höhenmeter – vom Ciampinoi hinunter nach St. Christina, mit den Dolomiten im Rücken. Saut dl Moro, die Mauer
+bei Sochers, die Kamelbuckel, die Wellen der Ciaslat, Nucia und der lange Schuss ins Zielstadion.
+
+<p>
+<img src="bilder/saslong-sochers.jpg" width="49%" alt="Saslong: Sochers, unten Gröden">
+<img src="bilder/saslong-fahrt.jpg" width="49%" alt="Saslong: Fahrt in der Ciaslat">
 </p>
 
 ### Was dich erwartet
 - **Echtes Gelände:** Höhendaten, Wald, Netze und Tore nach den Originalstrecken.
-- **Geist:** Deine Bestzeit fährt als Schatten mit – oder die eines Freundes.
-- **Liga:** Eine Rangliste für dich und deine Freunde, jede Zeit wird anhand der Fahrt geprüft.
-- **Wetter:** Sonne, Eis oder Neuschnee verändern Tempo und Linie.
+- **Geist:** Deine Bestzeit fährt als Schatten mit – die eines Freundes oder der Rennmodus, der am Limit fährt.
+- **Liga:** Eine Rangliste für dich und deine Freunde, jede Zeit wird anhand der Fahrt geprüft. Fahrten der anderen
+  lassen sich als Wiedergabe ansehen.
+- **Wetter:** Sonne, Eis oder Neuschnee verändern Tempo und Linie; die Ski-Abstimmung macht den Unterschied.
+- **Wie im Weltcup:** Schlittschuhstart aus dem Starthaus, Stürze, Netze, Zuschauer, Häuser und Wald entlang der Strecke.
 
 <p>
 <img src="bilder/streif-fahrt.jpg" width="49%" alt="Streif: Fahrer in der Kurve">
-<img src="bilder/lobby.jpg" width="49%" alt="Startbildschirm mit beiden Strecken">
+<img src="bilder/lobby.jpg" width="49%" alt="Startbildschirm mit allen drei Strecken">
 </p>
 
 ## Herunterladen
@@ -83,8 +94,12 @@ xattr -dr com.apple.quarantine "/Applications/Downhill Classics.app"
 3. Installieren – ohne Administratorrechte. Danach liegt «Downhill Classics» im Startmenü und auf dem Desktop.
 
 ## Fahren
-Du brauchst eine **Tastatur** oder ein **Gamepad** (Xbox oder PlayStation). Auf Tablets und Telefonen läuft das Spiel nicht.
-Die wichtigsten Tasten zeigt das Startbild, alle weiteren die Pause.
+Du brauchst eine **Tastatur** oder ein **Gamepad** (Xbox oder PlayStation). Mit Gamepad geht alles ohne Tastatur, auch
+alle Menüs. Auf Tablets und Telefonen läuft das Spiel nicht. Die wichtigsten Tasten zeigt das Startbild, alle weiteren
+die Pause.
+
+**Feedback:** Fehler gefunden oder eine Idee? **F8**, «Feedback senden» in der Pause oder am Gamepad R3. Auf Wunsch geht
+ein Bild der Stelle mit; was sonst mitgeschickt wird, steht gleich daneben.
 
 ## Liga
 Im Startbild einer Strecke oben rechts **Liga**: Namen eingeben (kein Passwort, keine E-Mail) und einmal das
@@ -104,7 +119,8 @@ unter **Hilfe → Was ist neu**.
 
 ## Quellen
 Gelände Lauberhorn: swissALTI3D und SWISSIMAGE © swisstopo. Gelände Streif: Land Tirol – data.tirol.gv.at
-(CC BY 4.0). Wege, Wald und Gebäude: © OpenStreetMap-Mitwirkende (ODbL). Alle Quellen und Lizenzen, auch der Musik,
+(CC BY 4.0). Gelände Saslong: Geländemodell und Orthofoto 2023 © Autonome Provinz Bozen – Südtirol (CC0 und CC BY 4.0),
+Panorama ausserhalb Südtirols TINITALY 1.1 © INGV (CC BY 4.0). Wege, Wald und Gebäude: © OpenStreetMap-Mitwirkende (ODbL). Alle Quellen und Lizenzen, auch der Musik,
 stehen im Spiel unter **Einstellungen → Über → Quellen und Lizenzen**. Die Bilder auf dieser Seite stammen aus dem Spiel.
 
 Dieses Repository enthält nur die Downloads; ein Hobbyprojekt ohne Verbindung zu den Veranstaltern der Rennen.
