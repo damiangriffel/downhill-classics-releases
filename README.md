@@ -1,6 +1,6 @@
 # Downhill Classics
 
-![Lauberhorn: Panoramakurve mit Eiger, Mönch und Jungfrau](bilder/titel-lauberhorn.jpg)
+![Lauberhorn: Panoramakurve mit Eiger, Mönch und Jungfrau](bilder/titel-1-0.jpg)
 
 Die grossen Abfahrten zum Selberfahren: **Lauberhorn** in Wengen, die **Streif** in Kitzbühel und die **Saslong** in
 Gröden, nachgebaut aus echten Geländedaten. Fahr gegen die Uhr, gegen deine eigene Bestzeit als Geist und in einer Liga mit deinen Freunden.
@@ -23,7 +23,7 @@ immer mit Eiger, Mönch und Jungfrau im Blick.
 
 <p>
 <img src="bilder/streif-lobby.jpg" width="49%" alt="Streif: Blick auf Kitzbühel">
-<img src="bilder/streif-mausefalle.jpg" width="49%" alt="Streif: Fahrer in Grün in der Mausefalle, Fernsehkamera">
+<img src="bilder/streif-mausefalle-tv.jpg" width="49%" alt="Streif: Fahrer in Grün in der Mausefalle, Fernsehkamera">
 </p>
 
 ### Saslong · Gröden
@@ -48,7 +48,7 @@ bei Sochers, die Kamelbuckel, die Wellen der Ciaslat, Nucia und der lange Schuss
 
 <p>
 <img src="bilder/fahrer-gestalten.jpg" width="49%" alt="Die Tafel «Mein Fahrer»: Anzug, Helm und Ski gestalten">
-<img src="bilder/lobby.jpg" width="49%" alt="Startbildschirm mit allen drei Strecken">
+<img src="bilder/lobby-1-0.jpg" width="49%" alt="Startbildschirm mit allen drei Strecken">
 </p>
 
 ## Herunterladen
