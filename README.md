@@ -1,6 +1,6 @@
 # Downhill Classics
 
-![Lauberhorn: Canadian Corner, im Hintergrund die Eigernordwand](bilder/titel-lauberhorn.jpg)
+![Lauberhorn: Panoramakurve mit Eiger, Mönch und Jungfrau](bilder/titel-lauberhorn.jpg)
 
 Die grossen Abfahrten zum Selberfahren: **Lauberhorn** in Wengen, die **Streif** in Kitzbühel und die **Saslong** in
 Gröden, nachgebaut aus echten Geländedaten. Fahr gegen die Uhr, gegen deine eigene Bestzeit als Geist und in einer Liga mit deinen Freunden.
@@ -14,16 +14,16 @@ Gratis, ohne Werbung, ohne Konto. **[→ Herunterladen](#herunterladen)**
 immer mit Eiger, Mönch und Jungfrau im Blick.
 
 <p>
-<img src="bilder/lauberhorn-hundschopf.jpg" width="49%" alt="Lauberhorn: Hundschopf mit Zuschauern">
-<img src="bilder/lauberhorn-fahrt.jpg" width="49%" alt="Lauberhorn: Fahrt zwischen den Fangnetzen, hinten das Lauterbrunnental">
+<img src="bilder/lauberhorn-lobby.jpg" width="49%" alt="Lauberhorn: Kernen-S mit Zuschauern">
+<img src="bilder/lauberhorn-kurve.jpg" width="49%" alt="Lauberhorn: Fahrer in Orange-Schwarz unter dem Mönch">
 </p>
 
 ### Streif · Kitzbühel
 3,2 km, 851 Höhenmeter – die gefürchtetste. Mausefalle, Steilhang, Hausbergkante und der Zielschuss ins volle Stadion.
 
 <p>
-<img src="bilder/streif-mausefalle.jpg" width="49%" alt="Streif: Mausefalle">
-<img src="bilder/streif-zielschuss.jpg" width="49%" alt="Streif: Zielschuss mit Blick auf Kitzbühel">
+<img src="bilder/streif-lobby.jpg" width="49%" alt="Streif: Blick auf Kitzbühel">
+<img src="bilder/streif-mausefalle.jpg" width="49%" alt="Streif: Fahrer in Grün in der Mausefalle, Fernsehkamera">
 </p>
 
 ### Saslong · Gröden
@@ -31,20 +31,23 @@ immer mit Eiger, Mönch und Jungfrau im Blick.
 bei Sochers, die Kamelbuckel, die Wellen der Ciaslat, Nucia und der lange Schuss ins Zielstadion.
 
 <p>
-<img src="bilder/saslong-sochers.jpg" width="49%" alt="Saslong: Sochers, unten Gröden">
-<img src="bilder/saslong-fahrt.jpg" width="49%" alt="Saslong: Fahrt in der Ciaslat">
+<img src="bilder/saslong-lobby.jpg" width="49%" alt="Saslong: Kamelbuckel vor dem Langkofel">
+<img src="bilder/saslong-weit.jpg" width="49%" alt="Saslong: Fahrer in Blau im Zielschuss, Weitwinkelkamera">
 </p>
 
 ### Was dich erwartet
+- **Dein Fahrer:** Anzug, Helm und Ski in eigenen Farben und Mustern gestalten – so siehst du dich auch in der Liga.
 - **Echtes Gelände:** Höhendaten, Wald, Netze und Tore nach den Originalstrecken.
-- **Geist:** Deine Bestzeit fährt als Schatten mit – die eines Freundes oder der Rennmodus, der am Limit fährt.
+- **Drei Ski:** «Plausch» verzeiht viel, «Sport» ist ausgewogen, mit «Weltcup» liegen Siegerzeiten drin.
+- **Training:** Ab jedem Abschnitt starten und nach einem Fehler 3 Sekunden zurückspulen.
+- **Geist:** Deine Bestzeit fährt als Schatten mit, die eines Freundes oder der «Rennfahrer» auf der Ideallinie.
 - **Liga:** Eine Rangliste für dich und deine Freunde, jede Zeit wird anhand der Fahrt geprüft. Fahrten der anderen
   lassen sich als Wiedergabe ansehen.
 - **Wetter:** Sonne, Eis oder Neuschnee verändern Tempo und Linie; die Ski-Abstimmung macht den Unterschied.
-- **Wie im Weltcup:** Schlittschuhstart aus dem Starthaus, Stürze, Netze, Zuschauer, Häuser und Wald entlang der Strecke.
+- **Wie im Weltcup:** Startuhr und Schlittschuhstart, Netze wie an den Rennen, Zuschauer, Fernsehkamera und Zielraum mit Abschwingen.
 
 <p>
-<img src="bilder/streif-fahrt.jpg" width="49%" alt="Streif: Fahrer in der Kurve">
+<img src="bilder/fahrer-gestalten.jpg" width="49%" alt="Die Tafel «Mein Fahrer»: Anzug, Helm und Ski gestalten">
 <img src="bilder/lobby.jpg" width="49%" alt="Startbildschirm mit allen drei Strecken">
 </p>
 
@@ -62,7 +65,7 @@ Intel-Datei. Der Mac braucht macOS 12 (Monterey) oder neuer.
 **Windows auf ARM** (z. B. Surface Pro X, Copilot+-PC mit Snapdragon): dieselbe Windows-Datei nehmen. Sie läuft dort
 übersetzt, etwas langsamer als auf einem gewöhnlichen PC.
 
-Jede Datei ist etwa 170 MB gross. Ältere Versionen und was neu ist: [alle Versionen](https://github.com/damiangriffel/downhill-classics-releases/releases).
+Jede Datei ist etwa 200 MB gross. Ältere Versionen und was neu ist: [alle Versionen](https://github.com/damiangriffel/downhill-classics-releases/releases).
 
 ## Beim ersten Öffnen kommt eine Warnung – das ist normal
 
@@ -102,7 +105,7 @@ die Pause.
 ein Bild der Stelle mit; was sonst mitgeschickt wird, steht gleich daneben.
 
 ## Liga
-Im Startbild einer Strecke oben rechts **Liga**: Namen eingeben (kein Passwort, keine E-Mail) und einmal das
+In der Lobby oder im Startbild einer Strecke auf **Liga**: Namen eingeben (kein Passwort, keine E-Mail) und einmal das
 **Beitrittswort** – das bekommst du von dem, der dich eingeladen hat. Danach gehen deine Bestzeiten automatisch in die
 Liga, und du kannst gegen die Fahrten der anderen als Geist antreten. Wo die Liga läuft und was dabei gespeichert wird,
 steht in der Liga-Tafel unter «Server · Daten».
@@ -115,7 +118,7 @@ Ohne Liga geht alles auch: Fahrten lassen sich als Datei verschicken und als Gei
   von Apple kommt dabei wieder (Schritte 2 bis 4 oben).
 
 Bestzeiten, Fahrten und Einstellungen bleiben bei jedem Update erhalten. Was neu ist, zeigt die App nach dem Update und
-unter **Hilfe → Was ist neu**.
+unter **Einstellungen → Über → Was ist neu**.
 
 ## Quellen
 Gelände Lauberhorn: swissALTI3D und SWISSIMAGE © swisstopo. Gelände Streif: Land Tirol – data.tirol.gv.at
